@@ -9,6 +9,9 @@ The output is one fixed sentence, byte-identical on every run.
 
 import os
 
+# The single sentence is built as apology + blame-shift + shrug: the cat
+# admits the coffee spilled, then argues the mug was trespassing in its
+# sunbeam, so the keyboard was only collateral damage. One line, one paw.
 LINE = (
     "I'm sorry the coffee drowned your keyboard, but the mug had been "
     "squatting in my sunbeam since breakfast, so I evicted it with one "
